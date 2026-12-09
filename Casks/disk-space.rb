@@ -1,8 +1,8 @@
 cask "disk-space" do
-  version "1.2.0"
-  sha256 "873e8146b0c073716b6b9320b040e206fdc2c2d7bc4066f52044ea58f37090ce"
+  version "1.2.1"
+  sha256 "e6b48df95285fecd221941e1e9f58d42369dbf8a9d4ef49018bdd228e96eefbd"
 
-  url "https://firebasestorage.googleapis.com/v0/b/myelevation-1.firebasestorage.app/o/diskspace%2Freleases%2F1.2.0%2FDiskSpace-1.2.0.dmg?alt=media&token=634dd766-6249-4a09-9ad3-d6f83bc0284a"
+  url "https://firebasestorage.googleapis.com/v0/b/myelevation-1.firebasestorage.app/o/diskspace%2Freleases%2F1.2.0%2FDiskSpace-1.2.1.dmg?alt=media&token=dec959c3-8da9-44af-b3b1-19b08d8a2456"
   name "Disk Space"
   desc "Disk usage analyser that shows where the space went while it scans"
   homepage "https://www.diskspace.io/"
